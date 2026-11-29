@@ -1,7 +1,1 @@
-# one of yall gottta work
-
-<img src="https://i.postimg.cc/2SfNbg2R/0C.gif" align=right>
-
-```
-test
-```
+# remaking ok
