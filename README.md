@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/2SfNbg2R/0C.gif" align=left width=450>
+<img src="https://i.postimg.cc/2SfNbg2R/0C.gif" align=left width=400>
 
   <table>
     <tr>
