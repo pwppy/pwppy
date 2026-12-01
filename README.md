@@ -7,4 +7,4 @@
     </tr>
   </table>
 
-<img src="https://komarev.com/ghpvc/?username=luuvbite&style=for-the-badge&color=c24948&label= pwppylings " alt="pwppy">
+komarev viewcounter stopped working lowkey i DONT know how to fix it
