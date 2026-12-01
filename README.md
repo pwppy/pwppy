@@ -7,4 +7,4 @@
     </tr>
   </table>
 
-<img src="https://komarev.com/ghpvc/?username=luuvbite&style=for-the-badge&color=90c1dd&label= pwppylings" alt="viewcounter please im begging u" align="right">
+<img src="https://komarev.com/ghpvc/?username=luuvbite&style=for-the-badge&color=c24948&label= pwppylings " alt="pwppy">
