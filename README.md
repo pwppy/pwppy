@@ -7,4 +7,5 @@
     </tr>
   </table>
 
-komarev viewcounter stopped working lowkey i DONT know how to fix it
+<img src="https://komarev.com/ghpvc/?username=luuvbite&label=okNOWitworks" alt="pwppy">
+ok its lowkey 6 am im not doing this yall can deal with the ugly viewxocunter
