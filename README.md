@@ -1,3 +1,12 @@
+# flexes my animation
+
+
+<video src="https://github.com/user-attachments/assets/aedf59dc-0769-4bfc-9d90-4248917aa2fb" controls></video>
+
+
+
+
+
 <img src="https://i.postimg.cc/2SfNbg2R/0C.gif" align=right width=450>
 
   <table>
