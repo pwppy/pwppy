@@ -1,10 +1,16 @@
-# MERRY CHRISTMAS !!! <3 PLS GO FOLLOW MY FRIENDS I LOVE THEM ALL SOSO MUCH : )
+# MERRY CHRISTMAS !!! <3 PLS GO FOLLOW MY FRIENDS I LOVE THEM ALL SOSO MUCH : ) Also ye animation memes Go
 
 
 
 
 
 <video src="https://github.com/user-attachments/assets/62c365f0-8372-47ae-8796-e7ef0aa20775" controls></video>
+
+<video src="https://github.com/user-attachments/assets/b8f37339-8c65-4e8a-9c43-9873adaa8585" controls></video>
+
+<video src="https://github.com/user-attachments/assets/752c3225-ca02-4624-9cfe-e85a81603a95" controls></video>
+
+
 
 
 
